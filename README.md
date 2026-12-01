@@ -1,10 +1,10 @@
-# 🚀 QuizMaster Challenge: Construye tu App de Quiz desde Cero en 3 Horas
+# ¿Puedes construir una App de Quiz completa en solo 3 horas?
 
-**Taller intensivo de 3 horas**
+**El desafío comienza ahora.**
 
 ## Descripción corta
 
-Taller práctico donde los estudiantes construirán desde cero una aplicación de quiz interactiva completa utilizando únicamente **HTML, CSS y JavaScript vanilla**. 
+Taller intensivo de 3 horas donde los estudiantes construirán desde cero una aplicación de quiz interactiva completa utilizando únicamente **HTML, CSS y JavaScript vanilla**.
 
 **Objetivo:** Desarrollar habilidades de construcción de aplicaciones web al implementar manejo de estado, manipulación del DOM, eventos, feedback visual, temporizadores y pantallas dinámicas en una app funcional.
 
@@ -63,10 +63,13 @@ Este repositorio contiene solo los archivos vacíos para que **tú los construya
 
 Puedes inspirarte en estos diseños (o crear el tuyo):
 
-- Pantalla de inicio limpia
-- Tarjeta de pregunta con botones
-- Feedback con colores
-- Pantalla de resultados
+![Pantalla de inicio](assets/inicio.jpg)
+
+![Pantalla de pregunta](assets/pregunta.jpg)
+
+![Pantalla de feedback](assets/feedback.jpg)
+
+![Pantalla de resultados](assets/resultados.jpg)
 
 ## 🚀 Cómo empezar
 
@@ -98,6 +101,6 @@ const quizData = [
 
 ---
 
-**¡Éxito en el reto! Construye, prueba y mejora tu Quiz App.**
+**¿Lo lograrás? El reloj corre. Construye, prueba y mejora tu Quiz App.**
 
 Creado para taller de estudiantes.
