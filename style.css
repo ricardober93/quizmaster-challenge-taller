@@ -1,12 +1,137 @@
-/* Estilos del Quiz App - Empieza aquí */
-
-/* Ejemplo de reset básico (opcional) */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
+/* ========== RESET Y BASE ========== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
 body {
-  /* Tu código aquí */
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #7c5cbf; /* Morado similar a los assets */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
 }
+.container {
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+  max-width: 520px;
+  width: 100%;
+  padding: 40px 32px;
+  text-align: center;
+}
+
+/* ========== PANTALLA INICIO ========== */
+.logo-icon { margin-bottom: 16px; }
+h1 { font-size: 2.4rem; color: #1a1a2e; margin-bottom: 12px; line-height: 1.2; }
+.subtitle { color: #666; margin-bottom: 28px; font-size: 1.05rem; }
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0 32px;
+  color: #555;
+  font-size: 0.95rem;
+}
+.stat { display: flex; align-items: center; gap: 6px; }
+.btn {
+  background: #4f6ef7;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  font-size: 1.15rem;
+  border-radius: 12px;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.2s;
+}
+.btn:hover { background: #3b5bdb; }
+
+/* ========== QUIZ ========== */
+.header-quiz {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.progress-text { color: #7c5cbf; font-weight: 600; }
+.timer-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+.progress-bar {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: #7c5cbf;
+  width: 0%;
+  transition: width 0.3s;
+}
+.question { font-size: 1.45rem; color: #1a1a2e; margin-bottom: 8px; font-weight: 700; text-align: left; }
+.hint { color: #888; text-align: left; margin-bottom: 20px; font-size: 0.95rem; }
+.options { display: flex; flex-direction: column; gap: 12px; }
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  border: 2px solid #e5e7eb;
+  padding: 14px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 1rem;
+  transition: all 0.15s;
+}
+.option-btn:hover:not(:disabled) { border-color: #7c5cbf; }
+.letter {
+  width: 32px; height: 32px;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: bold; color: white;
+  flex-shrink: 0;
+}
+.letter.a { background: #7c5cbf; }
+.letter.b { background: #4f6ef7; }
+.letter.c { background: #10b981; }
+.letter.d { background: #f59e0b; }
+.option-btn.correct { background: #dcfce7; border-color: #16a34a; color: #166534; }
+.option-btn.incorrect { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+.feedback {
+  margin-top: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.correct-text { color: #16a34a; }
+.incorrect-text { color: #dc2626; }
+
+/* ========== RESULTADOS ========== */
+.trophy { margin-bottom: 12px; }
+.score-big { font-size: 3.5rem; font-weight: 800; color: #16a34a; margin: 8px 0; }
+.score-label { color: #888; margin-bottom: 24px; }
+.result-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3f4f6;
+  text-align: left;
+  font-size: 0.95rem;
+}
+.result-left { display: flex; align-items: center; gap: 10px; }
